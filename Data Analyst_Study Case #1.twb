@@ -1,0 +1,3087 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20251.25.0313.2002                               -->
+<workbook original-version='18.1' source-build='2025.1.0 (20251.25.0313.2002)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <Layers />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Airline_Delay_Cause (Data Analyst_Study Case #1)' inline='true' name='federated.0dhsjx50c0dg9c1esrjb005y6aog' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Data Analyst_Study Case #1' name='excel-direct.1lfu7ax0onwwdz15it1hh0c7egon'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/User/Downloads/Data Analyst_Study Case #1.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.1lfu7ax0onwwdz15it1hh0c7egon' name='Airline_Delay_Cause' table='[Airline_Delay_Cause$]' type='table'>
+          <columns gridOrigin='A1:O10001:no:A1:O10001:0' header='yes' outcome='2'>
+            <column datatype='integer' name='year' ordinal='0' />
+            <column datatype='integer' name='month' ordinal='1' />
+            <column datatype='date' name='date' ordinal='2' />
+            <column datatype='string' name='carrier' ordinal='3' />
+            <column datatype='string' name='carrier_name' ordinal='4' />
+            <column datatype='string' name='airport' ordinal='5' />
+            <column datatype='string' name='city' ordinal='6' />
+            <column datatype='string' name='state' ordinal='7' />
+            <column datatype='string' name='airport_name' ordinal='8' />
+            <column datatype='integer' name='arr_delay' ordinal='9' />
+            <column datatype='integer' name='carrier_delay' ordinal='10' />
+            <column datatype='integer' name='weather_delay' ordinal='11' />
+            <column datatype='integer' name='nas_delay' ordinal='12' />
+            <column datatype='integer' name='security_delay' ordinal='13' />
+            <column datatype='integer' name='late_aircraft_delay' ordinal='14' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:O10001:no:A1:O10001:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[month]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>month</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[date]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>date</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>carrier</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[carrier]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>carrier</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>carrier_name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[carrier_name]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>carrier_name</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>airport</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[airport]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>airport</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>city</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[city]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>city</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>state</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[state]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>state</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>airport_name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[airport_name]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>airport_name</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RID_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>arr_delay</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[arr_delay]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>arr_delay</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>carrier_delay</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[carrier_delay]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>carrier_delay</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>weather_delay</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[weather_delay]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>weather_delay</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>nas_delay</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[nas_delay]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>nas_delay</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>security_delay</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[security_delay]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>security_delay</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>late_aircraft_delay</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[late_aircraft_delay]</local-name>
+            <parent-name>[Airline_Delay_Cause]</parent-name>
+            <remote-alias>late_aircraft_delay</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Carrier Delay Percentage' datatype='real' name='[Calculation_510595649525153793]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[carrier_delay]/[arr_delay]' />
+      </column>
+      <column caption='Airline_Delay_Cause' datatype='table' name='[__tableau_internal_object_id__].[Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC]' role='measure' type='quantitative' />
+      <column caption='Airport' datatype='string' name='[airport]' role='dimension' semantic-role='' type='nominal' />
+      <column caption='Airport Name' datatype='string' name='[airport_name]' role='dimension' type='nominal' />
+      <column caption='Arr Delay' datatype='integer' name='[arr_delay]' role='measure' type='quantitative' />
+      <column caption='Carrier' datatype='string' name='[carrier]' role='dimension' type='nominal' />
+      <column caption='Carrier Delay' datatype='integer' name='[carrier_delay]' role='measure' type='quantitative' />
+      <column caption='Carrier Name' datatype='string' name='[carrier_name]' role='dimension' type='nominal' />
+      <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+      <column caption='Late Aircraft Delay' datatype='integer' name='[late_aircraft_delay]' role='measure' type='quantitative' />
+      <column caption='Month' datatype='integer' name='[month]' role='dimension' type='quantitative' />
+      <column caption='Nas Delay' datatype='integer' name='[nas_delay]' role='measure' type='quantitative' />
+      <column caption='Security Delay' datatype='integer' name='[security_delay]' role='measure' type='quantitative' />
+      <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Weather Delay' datatype='integer' name='[weather_delay]' role='measure' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <column-instance column='[carrier]' derivation='None' name='[none:carrier:nk]' pivot='key' type='nominal' />
+      <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
+      <column-instance column='[date]' derivation='Month-Trunc' name='[tmn:date:ok]' pivot='key' type='ordinal' />
+      <group caption='Action (Carrier)' hidden='true' name='[Action (Carrier)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[carrier]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (City,State)' hidden='true' name='[Action (City,State)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[city]' />
+          <groupfilter function='level-members' level='[state]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (MONTH(Date))' hidden='true' name='[Action (MONTH(Date))]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[tmn:date:ok]' />
+        </groupfilter>
+      </group>
+      <drill-paths>
+        <drill-path name='state, city'>
+          <field>[state]</field>
+          <field>[city]</field>
+        </drill-path>
+      </drill-paths>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:carrier:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;HA&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;9E&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;DL&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;OO&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;MQ&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;EV&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;YX&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;AA&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;WN&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;F9&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;QX&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;UA&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;YV&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;NK&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;G4&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;AS&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;VX&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;OH&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;B6&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:city:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;Alexandria&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Belleville&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Bullhead City&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Cleveland&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Devils Lake&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Fayetteville&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Greensboro/High Point&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Honolulu&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Kalispell&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Lewisburg&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Medford&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Myrtle Beach&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Ontario&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Portsmouth&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Sacramento&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Savannah&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Stockton&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Washington&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Aberdeen&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Augusta&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Boston&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Charlotte Amalie&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Dayton&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Elmira/Corning&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Garden City&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Hattiesburg/Laurel&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Jacksonville&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Lafayette&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Lynchburg&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Mobile&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Norfolk&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Philadelphia&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Rhinelander&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Sanford&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;St. Augustine&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Twin Falls&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Worcester&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Akron&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Bangor&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Bristol/Johnson City/Kingsport&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Chicago&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Del Rio&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Evansville&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Grand Junction&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Hibbing&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Joplin&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Laredo&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Manhattan/Ft. Riley&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Montgomery&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Ogden&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Plattsburgh&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Rochester&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Santa Maria&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;St. Petersburg&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Vernal&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Youngstown/Warren&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Anchorage&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Bethel&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Cape Girardeau&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Colorado Springs&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Dothan&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Fort Dodge&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Gulfport/Biloxi&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Idaho Falls&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Key West&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Lihue&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Miami&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;New Haven&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Pago Pago&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Pueblo&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Salt Lake City&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Sheridan&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Tampa&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;West Palm Beach/Palm Beach&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Allentown/Bethlehem/Easton&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Bellingham&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Burbank&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Cody&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Dickinson&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Flagstaff&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Greenville&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Houston&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Kansas City&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Lewiston&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Melbourne&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Nantucket&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Orlando&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Prescott&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Saginaw/Bay City/Midland&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Scottsbluff&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Sun Valley/Hailey/Ketchum&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Waterloo&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Alamosa&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Barrow&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Brownsville&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Christiansted&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Denver&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Everett&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Grand Rapids&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Hilo&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Juneau&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Las Vegas&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Marquette&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Montrose/Delta&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Ogdensburg&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Pocatello&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Rock Springs&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Santa Rosa&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;State College&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Victoria&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Yuma&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Atlanta&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Bloomington/Normal&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Charleston/Dunbar&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Dallas&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;El Paso&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Fresno&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Harrisburg&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Jackson&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Kotzebue&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Louisville&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Missoula&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Niagara Falls&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Peoria&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Redding&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;San Juan&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Spokane&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Tucson&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Williston&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Abilene&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Austin&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Bozeman&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Charlottesville&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Daytona Beach&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Erie&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Gillette&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Hayden&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Jacksonville/Camp Lejeune&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Lake Charles&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Madison&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Moline&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;North Bend/Coos Bay&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Phoenix&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Richmond&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Santa Ana&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;St. Cloud&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Tyler&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Wrangell&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Ashland&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Bishop&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Champaign/Urbana&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Cordova&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Eagle&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Fort Smith&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Hancock/Houghton&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Islip&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Kodiak&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Longview&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Minot&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Newburgh/Poughkeepsie&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Pellston&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Raleigh/Durham&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;San Francisco&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Sitka&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Traverse City&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Wichita Falls&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Albany&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Baton Rouge&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Brunswick&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Cincinnati&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Des Moines&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Fairbanks&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Great Falls&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Hilton Head&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Kahului&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Latrobe&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Martha&apos;s Vineyard&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Mosinee&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Oklahoma City&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Ponce&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Rockford&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Sarasota/Bradenton&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Staunton&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Waco&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Appleton&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Billings&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Casper&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Columbia&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Dubuque&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Fort Lauderdale&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Gunnison&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Indianapolis&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Killeen&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Lincoln&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Midland/Odessa&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;New Orleans&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Palm Springs&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Pullman&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;San Angelo&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Shreveport&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Texarkana&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;West Yellowstone&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Arcata/Eureka&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Binghamton&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Cedar City&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Columbus&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Duluth&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Fort Leonard Wood&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Gustavus&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;International Falls&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;King Salmon&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Little Rock&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Milwaukee&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;New York&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Panama City&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Punta Gorda&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;San Antonio&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Sioux City&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Tokeen&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;White Plains&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Aspen&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Bismarck/Mandan&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Charleston&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Corpus Christi&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Eau Claire&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Fort Wayne&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Harlingen/San Benito&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Ithaca/Cortland&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Kona&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Los Angeles&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Mission/McAllen/Edinburg&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Newport News/Williamsburg&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Pensacola&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Rapid City&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;San Jose&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;South Bend&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Trenton&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Williamsport&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Atlantic City&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Boise&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Charlotte&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Dallas/Fort Worth&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Elko&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Gainesville&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Hartford&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Jackson/Vicksburg&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;La Crosse&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Lubbock&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Moab&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Nome&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Petersburg&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Reno&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;San Luis Obispo&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Springfield&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Tulsa&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Wilmington&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Alpena&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Bemidji&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Burlington&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Cold Bay&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Dillingham&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Flint&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Greer&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Huntsville&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Kearney&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Lexington&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Memphis&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Nashville&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Owensboro&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Providence&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Saipan&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Scranton/Wilkes-Barre&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Syracuse&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Watertown&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Albuquerque&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Beaumont/Port Arthur&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Buffalo&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Clarksburg/Fairmont&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Detroit&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Fargo&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Green Bay&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Hobbs&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Kalamazoo&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Lawton/Fort Sill&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Mason City&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Muskegon&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Omaha&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Portland&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Roswell&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Sault Ste. Marie&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Stillwater&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Walla Walla&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Adak Island&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Bakersfield&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Brainerd&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Chattanooga&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Deadhorse&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Escanaba&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Grand Forks&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Hays&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Jamestown&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Lansing&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Mammoth Lakes&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Monroe&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;North Platte&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Pierre&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Riverton/Lander&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Santa Barbara&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;St. George&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Valdosta&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Yakima&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Asheville&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Birmingham&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Cedar Rapids/Iowa City&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Concord&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Durango&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Fort Myers&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Hagerstown&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Iron Mountain/Kingsfd&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Knoxville&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Long Beach&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Minneapolis&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Newark&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Pasco/Kennewick/Richland&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Quincy&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;San Diego&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Sioux Falls&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Toledo&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Wichita&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Amarillo&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Bend/Redmond&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Butte&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;College Station/Bryan&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Dodge City&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Fort Collins/Loveland&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Guam&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Hyannis&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Ketchikan&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Liberal&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Meridian&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;New Bern/Morehead/Beaufort&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Paducah&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Provo&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Salina&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Seattle&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Tallahassee&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Wenatchee&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Aguadilla&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Baltimore&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Branson&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Cheyenne&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Decatur&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Eugene&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Grand Island&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Helena&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Johnstown&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Laramie&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Manchester&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Monterey&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Oakland&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Pittsburgh&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Roanoke&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Santa Fe&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;St. Louis&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Valparaiso&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Yakutat&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[City].[Name]' value='%null%' />
+        <semantic-value key='[Country].[Name]' value='%null%' />
+        <semantic-value key='[State].[Name]' value='%null%' />
+      </semantic-values>
+      <field-sort-info field-sort-order-type='custom-order'>
+        <field-sort-custom-order field='year' />
+        <field-sort-custom-order field='month' />
+        <field-sort-custom-order field='date' />
+        <field-sort-custom-order field='carrier' />
+        <field-sort-custom-order field='carrier_name' />
+        <field-sort-custom-order field='airport' />
+        <field-sort-custom-order field='city' />
+        <field-sort-custom-order field='state' />
+        <field-sort-custom-order field='airport_name' />
+        <field-sort-custom-order field='arr_delay' />
+        <field-sort-custom-order field='carrier_delay' />
+        <field-sort-custom-order field='Calculation_510595649525153793' />
+        <field-sort-custom-order field='weather_delay' />
+        <field-sort-custom-order field='nas_delay' />
+        <field-sort-custom-order field='security_delay' />
+        <field-sort-custom-order field='late_aircraft_delay' />
+        <field-sort-custom-order field='Geometry (generated)' />
+        <field-sort-custom-order field='Latitude (generated)' />
+        <field-sort-custom-order field='Longitude (generated)' />
+        <field-sort-custom-order field=':Measure Names' />
+        <field-sort-custom-order field='Multiple Values' />
+      </field-sort-info>
+      <object-graph>
+        <objects>
+          <object caption='Airline_Delay_Cause' id='Airline!Delay!Cause_B8423AA1295C4FF2A17FF2906C2F45DC'>
+            <properties context=''>
+              <relation connection='excel-direct.1lfu7ax0onwwdz15it1hh0c7egon' name='Airline_Delay_Cause' table='[Airline_Delay_Cause$]' type='table'>
+                <columns gridOrigin='A1:O10001:no:A1:O10001:0' header='yes' outcome='2'>
+                  <column datatype='integer' name='year' ordinal='0' />
+                  <column datatype='integer' name='month' ordinal='1' />
+                  <column datatype='date' name='date' ordinal='2' />
+                  <column datatype='string' name='carrier' ordinal='3' />
+                  <column datatype='string' name='carrier_name' ordinal='4' />
+                  <column datatype='string' name='airport' ordinal='5' />
+                  <column datatype='string' name='city' ordinal='6' />
+                  <column datatype='string' name='state' ordinal='7' />
+                  <column datatype='string' name='airport_name' ordinal='8' />
+                  <column datatype='integer' name='arr_delay' ordinal='9' />
+                  <column datatype='integer' name='carrier_delay' ordinal='10' />
+                  <column datatype='integer' name='weather_delay' ordinal='11' />
+                  <column datatype='integer' name='nas_delay' ordinal='12' />
+                  <column datatype='integer' name='security_delay' ordinal='13' />
+                  <column datatype='integer' name='late_aircraft_delay' ordinal='14' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <shared-views>
+    <shared-view name='federated.0dhsjx50c0dg9c1esrjb005y6aog'>
+      <datasources>
+        <datasource caption='Airline_Delay_Cause (Data Analyst_Study Case #1)' name='federated.0dhsjx50c0dg9c1esrjb005y6aog' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0dhsjx50c0dg9c1esrjb005y6aog'>
+        <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+        <column-instance column='[date]' derivation='Month-Trunc' name='[tmn:date:qk]' pivot='key' type='quantitative' />
+      </datasource-dependencies>
+      <filter class='quantitative' column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[tmn:date:qk]' included-values='in-range'>
+        <min>#2020-05-28 00:00:00#</min>
+        <max>#2022-07-01 00:00:00#</max>
+      </filter>
+    </shared-view>
+  </shared-views>
+  <actions>
+    <action caption='Filter 1 (generated)' name='[Action1_60F7512F65194B2CAE33F72051A99400]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='US Flight Delay' type='sheet' worksheet='Map' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='US Flight Delay' />
+      </command>
+    </action>
+    <action caption='Filter 2 (generated)' name='[Action2_1FE482F59ED7400583C81B9CC6986C0B]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='US Flight Delay' type='sheet' worksheet='Carrier' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='US Flight Delay' />
+      </command>
+    </action>
+    <action caption='Filter 3 (generated)' name='[Action3_397EB519C2F54A07A7D8D38AB7DFC0AD]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='US Flight Delay' type='sheet' worksheet='Carrier Delay Percentage ' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='US Flight Delay' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Carrier'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Airline_Delay_Cause (Data Analyst_Study Case #1)' name='federated.0dhsjx50c0dg9c1esrjb005y6aog' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0dhsjx50c0dg9c1esrjb005y6aog'>
+            <column caption='Arr Delay' datatype='integer' name='[arr_delay]' role='measure' type='quantitative' />
+            <column-instance column='[carrier_name]' derivation='Attribute' name='[attr:carrier_name:nk]' pivot='key' type='nominal' />
+            <column caption='Carrier' datatype='string' name='[carrier]' role='dimension' type='nominal' />
+            <column caption='Carrier Name' datatype='string' name='[carrier_name]' role='dimension' type='nominal' />
+            <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[carrier]' derivation='None' name='[none:carrier:nk]' pivot='key' type='nominal' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[arr_delay]' derivation='Sum' name='[sum:arr_delay:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[date]' derivation='Month-Trunc' name='[tmn:date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[date]' derivation='Month-Trunc' name='[tmn:date:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (City,State)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action1_60F7512F65194B2CAE33F72051A99400]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[city]' />
+              <groupfilter function='level-members' level='[state]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (MONTH(Date))]'>
+            <groupfilter function='level-members' level='[tmn:date:ok]' user:ui-action-filter='[Action3_397EB519C2F54A07A7D8D38AB7DFC0AD]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:carrier:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[sum:arr_delay:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (City,State)]</column>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (MONTH(Date))]</column>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[tmn:date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:carrier:nk]' />
+              <tooltip column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[attr:carrier_name:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[sum:arr_delay:qk]</rows>
+        <cols>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:carrier:nk]</cols>
+      </table>
+      <simple-id uuid='{93BCCDDE-E125-4135-B57E-A0404D2B5E8E}' />
+    </worksheet>
+    <worksheet name='Carrier Delay Percentage '>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Airline_Delay_Cause (Data Analyst_Study Case #1)' name='federated.0dhsjx50c0dg9c1esrjb005y6aog' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0dhsjx50c0dg9c1esrjb005y6aog'>
+            <column caption='Carrier Delay Percentage' datatype='real' name='[Calculation_510595649525153793]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[carrier_delay]/[arr_delay]' />
+            </column>
+            <column caption='Arr Delay' datatype='integer' name='[arr_delay]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_510595649525153793]' derivation='Avg' name='[avg:Calculation_510595649525153793:qk]' pivot='key' type='quantitative' />
+            <column caption='Carrier' datatype='string' name='[carrier]' role='dimension' type='nominal' />
+            <column caption='Carrier Delay' datatype='integer' name='[carrier_delay]' role='measure' type='quantitative' />
+            <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[date]' derivation='Month-Trunc' name='[tmn:date:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (Carrier)]'>
+            <groupfilter function='member' level='[carrier]' member='&quot;UA&quot;' user:ui-action-filter='[Action2_1FE482F59ED7400583C81B9CC6986C0B]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (City,State)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action1_60F7512F65194B2CAE33F72051A99400]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[city]' />
+              <groupfilter function='level-members' level='[state]' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (City,State)]</column>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (Carrier)]</column>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[tmn:date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[avg:Calculation_510595649525153793:qk]' value='p0.0%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[avg:Calculation_510595649525153793:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[avg:Calculation_510595649525153793:qk]</rows>
+        <cols>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[tmn:date:qk]</cols>
+      </table>
+      <simple-id uuid='{85A7F701-1BF1-4C8B-9D2E-7A233A6DFB7A}' />
+    </worksheet>
+    <worksheet name='Map'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Airline_Delay_Cause (Data Analyst_Study Case #1)' name='federated.0dhsjx50c0dg9c1esrjb005y6aog' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0dhsjx50c0dg9c1esrjb005y6aog'>
+            <column caption='Airport Name' datatype='string' name='[airport_name]' role='dimension' type='nominal' />
+            <column caption='Arr Delay' datatype='integer' name='[arr_delay]' role='measure' type='quantitative' />
+            <column-instance column='[airport_name]' derivation='Attribute' name='[attr:airport_name:nk]' pivot='key' type='nominal' />
+            <column caption='Carrier' datatype='string' name='[carrier]' role='dimension' type='nominal' />
+            <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
+            <column-instance column='[state]' derivation='None' name='[none:state:nk]' pivot='key' type='nominal' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[arr_delay]' derivation='Sum' name='[sum:arr_delay:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[date]' derivation='Month-Trunc' name='[tmn:date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[date]' derivation='Month-Trunc' name='[tmn:date:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (Carrier)]'>
+            <groupfilter function='member' level='[carrier]' member='&quot;UA&quot;' user:ui-action-filter='[Action2_1FE482F59ED7400583C81B9CC6986C0B]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (MONTH(Date))]'>
+            <groupfilter function='level-members' level='[tmn:date:ok]' user:ui-action-filter='[Action3_397EB519C2F54A07A7D8D38AB7DFC0AD]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='quantitative' column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Latitude (generated)]' included-values='non-null' />
+          <filter class='quantitative' column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Longitude (generated)]' included-values='non-null' />
+          <slices>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Latitude (generated)]</column>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Longitude (generated)]</column>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (Carrier)]</column>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (MONTH(Date))]</column>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[tmn:date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Longitude (generated)]' field-type='quantitative' max='39274697.087282382' min='9625135.9760940857' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Latitude (generated)]' field-type='quantitative' max='9130524.3589491174' min='-13727388.282357171' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='omit-on-special' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:state:nk]' value='false' />
+            <format attr='break-on-special' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:state:nk]' value='false' />
+            <format attr='show-null-value-warning' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:state:nk]' value='false' />
+            <format attr='omit-on-special' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Latitude (generated)]' value='false' />
+            <format attr='break-on-special' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Latitude (generated)]' value='false' />
+            <format attr='show-null-value-warning' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Latitude (generated)]' value='false' />
+            <format attr='omit-on-special' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Longitude (generated)]' value='false' />
+            <format attr='break-on-special' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Longitude (generated)]' value='false' />
+            <format attr='show-null-value-warning' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Longitude (generated)]' value='false' />
+            <format attr='omit-on-special' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:city:nk]' value='false' />
+            <format attr='break-on-special' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:city:nk]' value='false' />
+            <format attr='show-null-value-warning' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:city:nk]' value='false' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0' />
+          </style-rule>
+        </style>
+        <panes customization-axis='layer'>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <lod column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:state:nk]' />
+            </encodings>
+          </pane>
+          <pane generated-title='State' id='0' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Multipolygon' />
+            <encodings>
+              <lod column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:state:nk]' />
+              <geometry column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Geometry (generated)]' />
+            </encodings>
+          </pane>
+          <pane generated-title='City' id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:city:nk]' />
+              <size column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[sum:arr_delay:qk]' />
+              <lod column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:city:nk]' />
+              <tooltip column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[attr:airport_name:nk]' />
+              <lod column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:state:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='3.0386741161346436' />
+                <format attr='mark-transparency' value='193' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Latitude (generated)]</rows>
+        <cols>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{59999064-9CDF-458E-A9DC-B34811AE54E8}' />
+    </worksheet>
+    <worksheet name='Total Delay'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Airline_Delay_Cause (Data Analyst_Study Case #1)' name='federated.0dhsjx50c0dg9c1esrjb005y6aog' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0dhsjx50c0dg9c1esrjb005y6aog'>
+            <column caption='Arr Delay' datatype='integer' name='[arr_delay]' role='measure' type='quantitative' />
+            <column caption='Carrier' datatype='string' name='[carrier]' role='dimension' type='nominal' />
+            <column caption='Carrier Delay' datatype='integer' name='[carrier_delay]' role='measure' type='quantitative' />
+            <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column caption='Late Aircraft Delay' datatype='integer' name='[late_aircraft_delay]' role='measure' type='quantitative' />
+            <column caption='Nas Delay' datatype='integer' name='[nas_delay]' role='measure' type='quantitative' />
+            <column caption='Security Delay' datatype='integer' name='[security_delay]' role='measure' type='quantitative' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[arr_delay]' derivation='Sum' name='[sum:arr_delay:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[carrier_delay]' derivation='Sum' name='[sum:carrier_delay:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[late_aircraft_delay]' derivation='Sum' name='[sum:late_aircraft_delay:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[nas_delay]' derivation='Sum' name='[sum:nas_delay:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[security_delay]' derivation='Sum' name='[sum:security_delay:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[weather_delay]' derivation='Sum' name='[sum:weather_delay:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[date]' derivation='Month-Trunc' name='[tmn:date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[date]' derivation='Month-Trunc' name='[tmn:date:qk]' pivot='key' type='quantitative' />
+            <column caption='Weather Delay' datatype='integer' name='[weather_delay]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dhsjx50c0dg9c1esrjb005y6aog].[sum:arr_delay:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dhsjx50c0dg9c1esrjb005y6aog].[sum:carrier_delay:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dhsjx50c0dg9c1esrjb005y6aog].[sum:late_aircraft_delay:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dhsjx50c0dg9c1esrjb005y6aog].[sum:nas_delay:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dhsjx50c0dg9c1esrjb005y6aog].[sum:security_delay:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0dhsjx50c0dg9c1esrjb005y6aog].[sum:weather_delay:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (Carrier)]'>
+            <groupfilter function='member' level='[carrier]' member='&quot;UA&quot;' user:ui-action-filter='[Action2_1FE482F59ED7400583C81B9CC6986C0B]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (City,State)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action1_60F7512F65194B2CAE33F72051A99400]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[city]' />
+              <groupfilter function='level-members' level='[state]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (MONTH(Date))]'>
+            <groupfilter function='level-members' level='[tmn:date:ok]' user:ui-action-filter='[Action3_397EB519C2F54A07A7D8D38AB7DFC0AD]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[:Measure Names]</column>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (City,State)]</column>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (Carrier)]</column>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Action (MONTH(Date))]</column>
+            <column>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[tmn:date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='font-size' value='14' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[:Measure Names]' value='#f5ead7' />
+            <format attr='border-width' data-class='subtotal' value='0' />
+            <format attr='border-style' data-class='subtotal' value='none' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='subtotal' value='0' />
+            <format attr='border-style' data-class='subtotal' value='none' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-size' value='12' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[Multiple Values]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{D0548DB0-B590-4764-89F2-02F9C68FB15D}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='US Flight Delay'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='Airline_Delay_Cause (Data Analyst_Study Case #1)' name='federated.0dhsjx50c0dg9c1esrjb005y6aog' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0dhsjx50c0dg9c1esrjb005y6aog'>
+        <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+        <column-instance column='[date]' derivation='Month-Trunc' name='[tmn:date:qk]' pivot='key' type='quantitative' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98120' id='21' param='vert' type-v2='layout-flow' w='99034' x='483' y='940'>
+            <zone h='5758' id='22' type-v2='title' w='99034' x='483' y='940'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='92362' id='19' type-v2='layout-basic' w='99034' x='483' y='6698'>
+              <zone h='88824' id='16' param='horz' type-v2='layout-flow' w='99034' x='483' y='10236'>
+                <zone h='88824' id='14' type-v2='layout-basic' w='99034' x='483' y='10236'>
+                  <zone h='75741' id='7' param='horz' type-v2='layout-flow' w='99034' x='483' y='23319'>
+                    <zone h='75741' id='5' type-v2='layout-basic' w='99034' x='483' y='23319'>
+                      <zone h='75741' id='3' name='Map' w='49517' x='483' y='23319'>
+                        <zone-style>
+                          <format attr='border-color' value='#000000' />
+                          <format attr='border-style' value='none' />
+                          <format attr='border-width' value='0' />
+                          <format attr='margin' value='4' />
+                        </zone-style>
+                      </zone>
+                      <zone h='37870' id='10' name='Carrier' w='49517' x='50000' y='23319'>
+                        <zone-style>
+                          <format attr='border-color' value='#000000' />
+                          <format attr='border-style' value='none' />
+                          <format attr='border-width' value='0' />
+                          <format attr='margin' value='4' />
+                        </zone-style>
+                      </zone>
+                      <zone h='37871' id='12' name='Carrier Delay Percentage ' w='49517' x='50000' y='61189'>
+                        <zone-style>
+                          <format attr='border-color' value='#000000' />
+                          <format attr='border-style' value='none' />
+                          <format attr='border-width' value='0' />
+                          <format attr='margin' value='4' />
+                        </zone-style>
+                      </zone>
+                    </zone>
+                  </zone>
+                  <zone h='13083' id='13' name='Total Delay' show-title='false' w='99034' x='483' y='10236'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+              <zone h='3538' id='18' type-v2='layout-flow' w='99034' x='483' y='6698'>
+                <zone h='3538' id='17' name='Carrier Delay Percentage ' param='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[tmn:date:qk]' show-title='false' type-v2='filter' values='database' w='99034' x='483' y='6698'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run bold='true' fontalignment='1'>&lt;Sheet Name&gt;</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1150' minheight='1150' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='24' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98120' id='23' param='vert' type-v2='layout-flow' w='99034' x='483' y='940'>
+                <zone h='5758' id='22' type-v2='title' w='99034' x='483' y='940'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='97' h='13083' id='13' is-fixed='true' name='Total Delay' show-title='false' w='99034' x='483' y='10236'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='75741' id='3' is-fixed='true' name='Map' w='49517' x='483' y='23319'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='37870' id='10' is-fixed='true' name='Carrier' w='49517' x='50000' y='23319'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='3538' id='17' name='Carrier Delay Percentage ' param='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[tmn:date:qk]' show-title='false' type-v2='filter' values='database' w='99034' x='483' y='6698'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='37871' id='12' is-fixed='true' name='Carrier Delay Percentage ' w='49517' x='50000' y='61189'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{696B2316-2934-4208-932B-EE1E4C43E707}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Map'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='2' param='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[sum:arr_delay:qk]' type='size' />
+            <card pane-specification-id='2' param='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:city:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:airport_name:nk]</field>
+            <field>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:city:nk]</field>
+          </color-one-way>
+        </highlight>
+        <default-map-tool-selection tool='2' />
+      </viewpoint>
+      <simple-id uuid='{6068ADB0-D1C3-4A00-B969-61C15A43BBD7}' />
+    </window>
+    <window class='worksheet' name='Carrier'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:carrier:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:carrier:nk]</field>
+            <field>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:carrier_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{7B08C9B0-1191-42A5-9A7F-D0143F68F3DF}' />
+    </window>
+    <window class='worksheet' name='Carrier Delay Percentage '>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[yr:date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{04C8BADD-302A-4995-8425-2A36718F72FC}' />
+    </window>
+    <window class='worksheet' name='Total Delay'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='fit-width' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[:Measure Names]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{27B203C4-9C25-45D4-B27B-4FBF06D06899}' />
+    </window>
+    <window class='dashboard' maximized='true' name='US Flight Delay'>
+      <viewpoints>
+        <viewpoint name='Carrier'>
+          <zoom type='entire-view' />
+          <selection-collection>
+            <tuple-selection>
+              <tuple-reference>
+                <tuple-descriptor>
+                  <pane-descriptor>
+                    <x-fields>
+                      <field>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:carrier:nk]</field>
+                    </x-fields>
+                    <y-fields>
+                      <field>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[sum:arr_delay:qk]</field>
+                    </y-fields>
+                  </pane-descriptor>
+                  <columns>
+                    <field>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[none:carrier:nk]</field>
+                    <field>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[sum:arr_delay:qk]</field>
+                    <field>[federated.0dhsjx50c0dg9c1esrjb005y6aog].[attr:carrier_name:nk]</field>
+                  </columns>
+                </tuple-descriptor>
+                <tuple>
+                  <value>&quot;UA&quot;</value>
+                  <value>1052155500</value>
+                  <value>&quot;United Air Lines Inc.&quot;</value>
+                </tuple>
+              </tuple-reference>
+            </tuple-selection>
+          </selection-collection>
+        </viewpoint>
+        <viewpoint name='Carrier Delay Percentage '>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Map'>
+          <zoom type='entire-view' />
+          <highlight field='[federated.0dhsjx50c0dg9c1esrjb005y6aog].[sum:arr_delay:qk]' type='size'>
+            <bucket-selection />
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Total Delay'>
+          <zoom type='fit-width' />
+        </viewpoint>
+      </viewpoints>
+      <active id='22' />
+      <simple-id uuid='{A0064F82-1C8D-4C9E-BF24-5F43C9D72EC7}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Carrier' width='192'>
+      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
+      AABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Carrier Delay Percentage ' width='192'>
+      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
+      AElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Map' width='192'>
+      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
+      YkDdaSQA4kLRWlOr1YrCrpTCWkun08FaW7wehiFRFBXTqMySKpC4sKY3wmtra1SrVYJgMhI0
+      z3P6/T7WTqZdD4KAlZUVKpXKwqvANAQyFkhcWNOzeK/XYzgc4r2nWq3SbrcPl2TyntFoRKfT
+      metBnpIrgLiwplWgZrNJu90GKDrHZreZrS4dJQEQF55SijiOCcOQPM/J83yupcgYQxAEmCfP
+      E8ySAIjXxrTD6+gKM5VKhbW1NRqNBsaYuSuBBEC8FqbDm2HyPMC0h3hq2nrUaDTmWoYkAOK1
+      oLWm3W4zbdCZNonOmo4cnR0+La1A4rUy7SjLsowgCGg2m8cW15hu0+/35QogXi9aa1qtFvV6
+      vXgO+Gjz53SbWq0mARCvn2lVp1KpkCTJseeDp9s0m02pAonX13RVmWI1mQXkCnAC7z1pkpy6
+      2LJ4tRljiikXTyKzQizQ7Xb5l08/5df/9I/81z/7M1SrxT/fvUstCvmjt9+l9oKP34lXjwRg
+      gcFgwPb2Nvfv3KZvLf/r7/+OvW6XWq3Gl48e8ef/8Y/R02a0F5iNQLw65B7gKf7h66/4P5/+
+      mr29vckjd97x3994SMU+5p0f/g9a698970MUL0GuAE+x2WhgtGZjYwPvPbb3gIdf/pJIQ1T7
+      KwnABSc3wU/xzvoGP/vg+zQrFS632vzPP/kZb1x6m0qlRnvrh3KTfMFJFegF2DzBZkP+8q9+
+      zsbmBh/90UfUwtrTPyheOXIFeAEmiMlcRK/X4+6j2/zNJ3993ockXpDcA7yger0+GXiVwHv1
+      75334YgXJFWgl3Dnzh02NzePzUUjLg4JgCg1uQcQpSYBEKUmARClJgEQpSYBEKUmARClJgEQ
+      pSYBEKUmARClJgEQpSYBEKUmARClJgEQpSYBEKUmARClJgEQpSYBEKUmARClJgEQpSYBEKUm
+      ARClJgEQpSYBEKUmARClJgEQpSYBEKUmARClJgEQpSYBEKUmARClJgEQpSYBEKUmARClJgEQ
+      pSYBEKUmARClJgEQpSYBeA7ee7z3530Y4gxJAESpyUrxz0Epdd6HIM6YXAFEqUkARKlJAESp
+      SQBEqUkARKlJAESpSQBEqUkARKlJAESpSQBEqUkARKlJAESpSQBEqUkARKlJAESpSQBEqUkA
+      RKlJAESpSQBEqUkARKlJAESpSQBEqUkAXiMyadfzkwC8RmTeoucnARClJgEQpSYBEKUmARCl
+      JgEQpSYBEKUmARClJgEQpfbKB0CWJRLL9MoHAGA0GmGtlSCIM3chAhCGId578jw/70MRr5lX
+      fo0wpVQRACHO2isfgCkZ6CWW4UJUgYRYFgmAKLWlVIGmTZfee7TWUn0Rr6wzD4D3nvF4TJIk
+      BEFAvV4/668Q4swsJQBJkhDHMcaYs969EGfqzALgnCPPc4wxtNttqfacYtqkK/8bnb8zCYBz
+      jk6nQ5IkGGNYX1+X/3NP4ZzDOUcYhud9KKV3ZleAaWdVGIZS+J/CGIPW0gD3KlDj8djHcfzS
+      O5rtqZUAiIvizE5DSikp+OLCOfPrsIRAXCRSERWlpkGm1BPlpUGqLaK8pAokSk0CIEpNAiBK
+      TQIgSk0CIEpNAiBKLciy7LyPQYhz82+qVMYiQ4UNFAAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='56' name='Total Delay' width='192'>
+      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
+      TkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='US Flight Delay' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
